@@ -74,6 +74,6 @@ MIT.
 
 ## Related
 
-- [youtube-thumbnail-tester](https://github.com/0xelitesystem/youtube-thumbnail-tester) - preview thumbnails across YouTube placements
+- [thumbnail-placement-preview](https://github.com/0xelitesystem/thumbnail-placement-preview) - preview thumbnails across YouTube placements
 - [youtube-chapter-marker-builder](https://github.com/0xelitesystem/youtube-chapter-marker-builder) - validate chapter timestamps
 - [youtube-creator-checklist](https://github.com/0xelitesystem/youtube-creator-checklist) - pre-publish checks
